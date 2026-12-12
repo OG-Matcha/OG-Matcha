@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <a href="https://www.ogmatcha.com"><img src="https://img.shields.io/badge/Website-ogmatcha.com-2ea44f?style=flat-square"/></a>
+  <a href="https://www.ogmatcha.com/en/"><img src="https://img.shields.io/badge/Website-ogmatcha.com-2ea44f?style=flat-square"/></a>
   <a href="https://ifalab-ncu.com/en/members/ju-shen-huang/"><img src="https://img.shields.io/badge/Lab-IFA%20Lab%20%40%20NCU-8A63D2?style=flat-square"/></a>
   <a href="https://www.linkedin.com/in/ogmatcha/"><img src="https://img.shields.io/badge/LinkedIn-ogmatcha-0A66C2?style=flat-square&logo=linkedin"/></a>
   <a href="https://leetcode.com/OG_Matcha/"><img src="https://img.shields.io/badge/LeetCode-OG__Matcha-FFA116?style=flat-square&logo=leetcode&logoColor=white"/></a>
@@ -26,7 +26,7 @@
 |---|---|---|
 | [**MedaLink 醫數行銷**](https://medalink.ai/) | An AI front desk for clinics: replies to messages, books slots, follows up on revisits. Live since 2026/07, used by clinics every day | Co-founder & FDE |
 | [**Finctory 斐闊**](https://www.finctory.com/) | Fintech startup behind the products below; NT$1M+ in competition prizes and grants | Co-founder & CTO |
-| ↳ [**oSave 財伴**](https://www.finctory.com/products/osave/) | Expense-tracking app that answers "is my money actually healthy?" — on the [App Store](https://apps.apple.com/tw/app/id6773630700) and [Google Play](https://play.google.com/store/apps/details?id=com.finctory.osave) | CTO, architecture & backend |
+| ↳ [**oSave 財伴**](https://www.ogmatcha.com/en/work/osave/) | Expense-tracking app that answers "is my money actually healthy?" — shipped to the App Store and Google Play; project now concluded ([case study](https://www.ogmatcha.com/en/work/osave/)) | CTO, architecture & backend |
 | ↳ [**SurPrice 找好康**](https://surprice-web.finctory.com/) | Finds deals across supermarkets, drugstores and convenience stores; save them into your own coupon book, no download | CTO, lead developer |
 | [**oshi 推し看板**](https://oshi.ogmatcha.com/) | Anime pop-up shops, art exhibitions, doujin markets and themed cafés in Taiwan and Japan on one page, updated daily, with push alerts for the series you follow | Solo project |
 | [**Taobao Exchange 淘換算**](https://chromewebstore.google.com/detail/neikbgpobachnkgcefcmedgojmedbfmk) | Chrome extension that shows NT$ right next to every Taobao price. On the Chrome Web Store | Solo developer |
