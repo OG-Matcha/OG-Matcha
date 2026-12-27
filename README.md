@@ -32,7 +32,6 @@
 | [**Taobao Exchange 淘換算**](https://chromewebstore.google.com/detail/neikbgpobachnkgcefcmedgojmedbfmk) | Chrome extension that shows NT$ right next to every Taobao price. On the Chrome Web Store | Solo developer |
 | [**Daoshou 到手價**](https://daoshou.ogmatcha.com/) | What something bought in Japan really costs in NT$, after tax refund, card fee and customs | Solo project |
 | [**Goods Ledger**](https://goods.ogmatcha.com/) | A ledger for people who buy anime and idol merchandise | Solo project |
-| [**Air-conditioner cost calculator 冷氣電費計算機**](https://dianfei.ogmatcha.com/) | How much one air conditioner really adds to a Taiwanese electricity bill, under tiered rates | Solo project |
 
 ## 🛠️ Open source
 
