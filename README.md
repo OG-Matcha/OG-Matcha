@@ -28,16 +28,30 @@
 | [**Finctory 斐闊**](https://www.finctory.com/) | Fintech startup behind the products below; NT$1M+ in competition prizes and grants | Co-founder & CTO |
 | ↳ [**oSave 財伴**](https://www.ogmatcha.com/en/work/osave/) | Expense-tracking app that answers "is my money actually healthy?" — shipped to the App Store and Google Play; project now concluded | CTO, architecture & backend |
 | ↳ [**SurPrice 找好康**](https://surprice-web.finctory.com/) | Finds deals across supermarkets, drugstores and convenience stores; save them into your own coupon book, no download | CTO, lead developer |
-| [**oshi 推し看板**](https://oshi.ogmatcha.com/) | Anime pop-up shops, art exhibitions, doujin markets and themed cafés in Taiwan and Japan on one page, updated daily, with push alerts for the series you follow | Solo project |
+| [**oshi 推し看板**](https://oshi.ogmatcha.com/) | Anime pop-up shops, art exhibitions, doujin markets and collab cafés in Taiwan and Japan on one page, updated every morning, with push alerts for the series you follow | Solo project |
 | [**Taobao Exchange 淘換算**](https://chromewebstore.google.com/detail/neikbgpobachnkgcefcmedgojmedbfmk) | Chrome extension that shows NT$ right next to every Taobao price. On the Chrome Web Store | Solo developer |
+| [**Daoshou 到手價**](https://daoshou.ogmatcha.com/) | What something bought in Japan really costs in NT$, after tax refund, card fee and customs | Solo project |
+| [**Goods Ledger**](https://goods.ogmatcha.com/) | A ledger for people who buy anime and idol merchandise | Solo project |
+| [**Air-conditioner cost calculator 冷氣電費計算機**](https://dianfei.ogmatcha.com/) | How much one air conditioner really adds to a Taiwanese electricity bill, under tiered rates | Solo project |
 
-## 🛠️ Open source I'm building
+## 🛠️ Open source
 
 | Project | What it is |
 |---|---|
-| [**tessera**](https://github.com/OG-Matcha/tessera) | A Claude Code mod, Windows and CJK first: image and text previews in any terminal, themed replies with CJK-correct tables and charts, folded long diffs, tasks carried into the next session |
-| [**orca-companion-kit**](https://github.com/OG-Matcha/orca-companion-kit) | Build your own Orca theme, cursor and desktop companion with AI, without touching the install |
-| [**jieban 捷伴**](https://github.com/OG-Matcha/jieban) | Accessible-MRT microservice for Taipei's city app (2026 Taipei Autumn Hackathon) |
+| [**tessera**](https://github.com/OG-Matcha/tessera) | A Claude Code mod, Windows and CJK first: image and text previews in any terminal, CJK-correct tables and charts, folded long diffs, and guards for multi-agent runs and Traditional Chinese writing |
+| [**jieban 捷伴**](https://github.com/OG-Matcha/jieban) | Accessible-MRT companion for Taipei's city app: step-free routes, spoken directions, on-device speech. Team project, Honourable Mention at the 2026 Taipei Autumn Coding Festival |
+| [**orca-companion-kit**](https://github.com/OG-Matcha/orca-companion-kit) | Build your own Orca theme, cursor and desktop companion with AI. Archived in December 2026 |
+
+## 🏆 Highlights
+
+| When | What |
+|---|---|
+| 2026/12 | Cathay Life Insurance FinTech Project Scholarship, for oSave ([announcement](https://im.mgt.ncu.edu.tw/homes/9629/post)) |
+| 2025/09 | Best Startup Award, Taitung Innovation & Entrepreneurship Competition ([announcement](https://www.taitung.gov.tw/News_Content.aspx?n=13370&s=142075)) |
+| 2025/02 | 1st place, 6th TSMC IT CareerHack, AI Ops track ([announcement](https://im.mgt.ncu.edu.tw/homes/9168/post)) |
+| 2024/11 | 1st place, 29th Information Application Service Innovation Contest, Security track ([case study](https://www.ogmatcha.com/en/work/phishforge/)) |
+
+The full record is on my [résumé page](https://www.ogmatcha.com/en/resume/).
 
 ## 👨🏻‍💻 About me
 
@@ -53,21 +67,22 @@ before:
   - D/CEO @ 2024 NCU Fresh Web (2023/10–2024/12)
   - Co-founder @ United Developer Club (2023/09–2023/12)
   - Member @ SAP Student Team, Basis & S/4HANA (2022/10–2024/02)
+  - Research Assistant @ National Central University (2023/07–2026/06)
   - Tutor, Python Programming
-education: [M.S. in MIS @ NCU (in progress), B.S. in MIS @ NCU]
+education: [M.S. in MIS @ NCU (2026/09–), B.S. in MIS @ NCU (2026/06)]
 interests: [AI Agents, Developer Tools, Web Development, Data Science, UI/UX]
 hobbies: [Programming, Gaming, Anime, Manga, Comedy]
 ```
 
-## 🚀 Tools I use
+## 🧰 Tools I use
 
-![Languages](https://go-skill-icons.vercel.app/api/icons?i=py,ts,js,java,cpp,dart,php&titles=true)
+![Languages: Python, TypeScript, JavaScript, Java, C++, Dart, PHP](assets/tools/languages.svg)
 
-![AI & Data](https://go-skill-icons.vercel.app/api/icons?i=pytorch,tensorflow,sklearn,langchain,numpy,pandas&titles=true)
+![AI & Data: LangChain, PyTorch, TensorFlow, scikit-learn, NumPy, pandas](assets/tools/ai-data.svg)
 
-![Web](https://go-skill-icons.vercel.app/api/icons?i=vue,nuxt,tailwind,nodejs,fastapi,django,postgres,redis&titles=true)
+![Web & App: Vue, Nuxt, React, three.js, Tailwind, Flutter, Node.js, FastAPI, Django](assets/tools/web-app.svg)
 
-![Infra](https://go-skill-icons.vercel.app/api/icons?i=docker,linux,nginx,azure,git&titles=true)
+![Infra: Cloudflare, Workers, Firebase, PostgreSQL, Redis, Docker, Linux, Nginx, Azure, Actions, Git](assets/tools/infra.svg)
 
 ## 📈 GitHub
 
